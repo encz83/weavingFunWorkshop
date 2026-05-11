@@ -21,7 +21,7 @@
 
 ## 环境要求
 
-- JDK 8 / JDK 11
+- JDK 8+ / JDK 17
 - Maven 3.6+
 - MySQL 5.7+
 - Nacos 2.x
