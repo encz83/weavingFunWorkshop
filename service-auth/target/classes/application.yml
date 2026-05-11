@@ -1,0 +1,28 @@
+server:
+  port: 8083
+
+spring:
+  application:
+    name: auth-service
+  datasource:
+    driver-class-name: com.mysql.cj.jdbc.Driver
+    url: jdbc:mysql://localhost:3306/ecommerce?useSSL=false&serverTimezone=UTC&useUnicode=true&characterEncoding=utf8
+    username: root
+    password: 123456
+  cloud:
+    nacos:
+      discovery:
+        server-addr: 127.0.0.1:8848
+        username: nacos
+        password: nacos
+
+mybatis:
+  mapper-locations: classpath:mapper/*.xml
+  type-aliases-package: com.wfw.ecommerce.auth.entity
+  configuration:
+    map-underscore-to-camel-case: true
+
+jwt:
+  secret: wfw-ecommerce-jwt-secret-please-change-me-in-production-must-be-long-enough
+  expire-seconds: 7200
+  issuer: wfw-auth
